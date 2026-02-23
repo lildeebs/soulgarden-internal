@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SoulGarden Affiliate Program | Grow Your Income</title>
+<link rel="icon" type="image/png" href="../assets/sprout-logo.png"/>
+<!-- Google Fonts: Nunito (brand kit font – full weight range) -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600;1,700&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Nunito', 'sans-serif'],
+            heading: ['Nunito', 'sans-serif'],
+            body: ['Nunito', 'sans-serif'],
+          },
+          colors: {
+            brandCream: '#FBF5E4',
+            brandCreamAccent: '#F9ECC4',
+            brandLightBlue: '#D9E4F7',
+            brandLightBlueAccent: '#C6D4F3',
+            brandPencil: '#2D2D2D',
+            brandRose: '#F3D3DB',
+            brandRoseAccent: '#ECBCC8',
+            brandGreenDark: '#91A48F',
+          },
+          animation: {
+            'float': 'float 6s ease-in-out infinite',
+            'float-slow': 'float 8s ease-in-out infinite',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
+              '50%': { transform: 'translateY(-20px) rotate(5deg)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="brand-typography">
+    /* Brand kit: Nunito for all text (headings + body) */
+    html, body {
+      font-family: 'Nunito', sans-serif;
+    }
+    body *, body *::before, body *::after {
+      font-family: inherit;
+    }
+  </style>
+<style data-purpose="custom-animations">
+    .fade-in-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    .fade-in-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .claymorphic-blob {
+      border-radius: 50%;
+      filter: blur(40px);
+      position: absolute;
+      z-index: -1;
+      opacity: 0.6;
+    }
+    .gradient-text {
+      background: linear-gradient(to right, #ECBCC8, #C6D4F3, #91A48F);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-out, padding 0.3s ease;
+    }
+    .accordion-item.active .accordion-content {
+      max-height: 400px;
+      padding-bottom: 1rem;
+    }
+    .accordion-item.active .accordion-icon {
+      transform: rotate(180deg);
+    }
+    /* Sticky-note style (matches sample landing page) */
+    .sticky-note {
+      position: relative;
+      border: 2px solid rgba(45, 45, 45, 0.35);
+      box-shadow: 3px 3px 0 rgba(45, 45, 45, 0.12);
+      /* Slightly irregular hand-drawn feel */
+      border-radius: 99% 2% 97% 3% / 3% 96% 2% 98%;
+    }
+    .sticky-note--pink { background-color: #F3D3DB; }
+    .sticky-note--green { background-color: #d4e9d7; }
+    .sticky-note--blue { background-color: #D9E4F7; }
+    .sticky-note--lavender { background-color: #E8E0F0; }
+    .sticky-note--cream { background-color: #F9ECC4; }
+    .sticky-note--white { background-color: #fff; }
+  </style>
+</head>
+<body class="font-sans selection:bg-brandLightBlueAccent/30" style="background-color: #FBF5E4; color: #2D2D2D;">
+<!-- BEGIN: StickyNav (logo + social icons + Get App only, like sample landing page) -->
+<nav class="fixed top-0 w-full z-50 glass-nav border-b border-white/30">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<a href="#" class="flex items-center shrink-0"><img src="../assets/soulgarden-logo.png" alt="SoulGarden" class="h-10 w-auto object-contain"/></a>
+<div class="flex items-center gap-3">
+<a href="https://soulgarden.app" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full flex items-center justify-center text-white transition-opacity hover:opacity-90" style="background-color: #C6D4F3;" aria-label="Instagram"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+<a href="https://soulgarden.app" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full flex items-center justify-center text-white transition-opacity hover:opacity-90" style="background-color: #C6D4F3;" aria-label="TikTok"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.09 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+<a href="https://www.pinterest.com/soulgardenapp" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full flex items-center justify-center text-white transition-opacity hover:opacity-90" style="background-color: #C6D4F3;" aria-label="Pinterest"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.214 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg></a>
+<a href="#" class="text-white px-5 py-2.5 rounded-full font-bold text-sm transition-all hover:opacity-90 active:scale-95 shrink-0" style="background-color: #2D2D2D; box-shadow: 3px 3px 0px 0px rgba(45,45,45,0.12);">Get App</a>
+</div>
+</div>
+</nav>
+<!-- END: StickyNav -->
+<!-- BEGIN: HeroSection -->
+<section class="relative pt-40 pb-24 px-6 overflow-hidden" style="background-image: linear-gradient(rgba(251, 245, 228, 0.75), rgba(251, 245, 228, 0.75)), url('../assets/hero-bg.png'); background-size: cover; background-position: center;">
+<!-- Floating Blobs -->
+<div class="max-w-4xl mx-auto text-center relative z-10 fade-in-up">
+<h1 class="text-5xl md:text-7xl font-black mb-6 leading-tight">
+        Grow Your Income, <br/>
+<span style="color: #91A48F;">One Seed at a Time</span>
+</h1>
+<div class="sticky-note sticky-note--pink inline-block px-6 py-5 mb-10 max-w-2xl mx-auto text-left">
+  <p class="text-xl md:text-2xl font-medium leading-relaxed m-0" style="color: #2D2D2D;">
+    SoulGarden pays you 30% recurring when your audience joins. Apply once, share your link, and let it grow.
+  </p>
+</div>
+<div class="flex flex-wrap justify-center gap-4">
+<button class="text-white px-8 py-4 rounded-2xl font-extrabold text-lg transition-all hover:-translate-y-1" style="background-color: #2D2D2D; box-shadow: 3px 3px 0px 0px rgba(45,45,45,0.12);">
+          Start Earning Now
+        </button>
+</div>
+</div>
+</section>
+<!-- END: HeroSection -->
+<!-- BEGIN: EarningsCalculator -->
+<section class="py-24 px-6 relative" id="earnings" style="background-color: #D9E4F7; background-image: none;">
+<div class="max-w-6xl mx-auto fade-in-up">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-black mb-4">Manifest Your Abundance</h2>
+<p class="text-lg font-medium" style="color: #2D2D2D; opacity: 0.85;">See what you could earn based on your community size.</p>
+</div>
+<div class="sticky-note sticky-note--white rounded-[2rem] p-8 md:p-12">
+<div class="text-center mb-12">
+<div class="text-6xl md:text-7xl font-black mb-4" style="color: #91A48F;">
+    $<span id="total-earnings">0.00</span>/mo
+  </div>
+<p class="text-gray-500 font-bold uppercase tracking-widest text-sm">Your Potential Monthly Abundance</p>
+</div>
+<div class="grid md:grid-cols-2 gap-12 md:gap-20">
+<!-- Basic Plan Slider -->
+<div class="sticky-note sticky-note--cream p-6 space-y-6">
+<div class="flex justify-between items-start">
+<div class="flex flex-col">
+<span class="font-black text-gray-900">Basic Plan</span>
+<span class="text-xs font-bold text-[#91A48F]">$4.99 USD / month</span>
+</div>
+<div class="bg-white px-3 py-1 rounded-full shadow-sm border border-[#C6D4F3]">
+<span class="text-lg font-black ml-1" style="color: #91A48F;" id="basic-referral-count">0</span>
+<span class="font-bold text-[10px] uppercase ml-1" style="color: #2D2D2D; opacity: 0.6;">referrals</span>
+</div>
+</div>
+<div class="relative py-4">
+<input class="w-full h-3 bg-gray-200 rounded-full appearance-none cursor-pointer focus:outline-none" style="accent-color: #91A48F;" id="basic-slider" max="500" min="0" type="range" value="0"/>
+<div class="flex justify-between text-[10px] font-black text-gray-400 mt-2 uppercase tracking-tighter">
+<span>0 Referrals</span>
+<span>500 Referrals</span>
+</div>
+</div>
+</div>
+<!-- Pro Plan Slider -->
+<div class="sticky-note sticky-note--lavender p-6 space-y-6">
+<div class="flex justify-between items-start">
+<div class="flex flex-col">
+<span class="font-black text-gray-900">Pro Plan</span>
+<span class="text-xs font-bold text-[#91A48F]">$39.99 USD / year</span>
+</div>
+<div class="bg-white px-3 py-1 rounded-full shadow-sm border border-[#C6D4F3]">
+<span class="text-lg font-black ml-1" style="color: #91A48F;" id="pro-referral-count">0</span>
+<span class="font-bold text-[10px] uppercase ml-1" style="color: #2D2D2D; opacity: 0.6;">referrals</span>
+</div>
+</div>
+<div class="relative py-4">
+<input class="w-full h-3 bg-gray-200 rounded-full appearance-none cursor-pointer focus:outline-none" style="accent-color: #91A48F;" id="pro-slider" max="500" min="0" type="range" value="0"/>
+<div class="flex justify-between text-[10px] font-black text-gray-400 mt-2 uppercase tracking-tighter">
+<span>0 Referrals</span>
+<span>500 Referrals</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-gray-100 text-center">
+<p class="text-sm text-gray-400 font-medium italic">*Calculated at 30% recurring commission based on active referrals.</p>
+</div></div>
+</div>
+</section>
+<!-- END: EarningsCalculator -->
+<!-- BEGIN: HowItWorks -->
+<section class="py-24 px-6 overflow-hidden" id="how-it-works" style="background-color: #F3D3DB;">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-20 fade-in-up">
+<h2 class="text-4xl md:text-5xl font-black mb-6">Simple Steps to Success</h2>
+<p class="text-xl max-w-2xl mx-auto font-medium" style="color: #2D2D2D; opacity: 0.9;">Plant your link. Share. Get paid.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Step 1 -->
+<div class="sticky-note sticky-note--pink p-10 fade-in-up transition-transform hover:-translate-y-2" style="transition-delay: 100ms">
+<div class="w-16 h-16 rounded-2xl flex items-center justify-center mb-8 shrink-0" style="background-color: #ECBCC8; color: #2D2D2D;">
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" class="w-8 h-8"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 002.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 00-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 00.75-.75 2.25 2.25 0 00-.1-.664m-5.8 0A2.251 2.251 0 0113.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25z"/></svg>
+</div>
+<h3 class="text-2xl font-black mb-4" style="color: #2D2D2D;">1. Apply Today</h3>
+<p class="font-medium leading-relaxed" style="color: #2D2D2D; opacity: 0.85;">
+            Takes 60 seconds. We're open to creators of all sizes who believe in play, not pressure.
+          </p>
+</div>
+<!-- Step 2 -->
+<div class="sticky-note sticky-note--green p-10 fade-in-up transition-transform hover:-translate-y-2" style="transition-delay: 200ms">
+<div class="w-16 h-16 rounded-2xl flex items-center justify-center mb-8 shrink-0" style="background-color: rgba(145,164,143,0.85); color: #2D2D2D;">
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" class="w-8 h-8"><path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244"/></svg>
+</div>
+<h3 class="text-2xl font-black mb-4" style="color: #2D2D2D;">2. Share Your Link</h3>
+<p class="font-medium leading-relaxed" style="color: #2D2D2D; opacity: 0.85;">
+            Your unique link plus a library of beautiful creatives and templates. Pick what works for your audience.
+          </p>
+</div>
+<!-- Step 3 -->
+<div class="sticky-note sticky-note--blue p-10 fade-in-up transition-transform hover:-translate-y-2" style="transition-delay: 300ms">
+<div class="w-16 h-16 rounded-2xl flex items-center justify-center mb-8 shrink-0" style="background-color: #C6D4F3; color: #2D2D2D;">
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" class="w-8 h-8"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z"/></svg>
+</div>
+<h3 class="text-2xl font-black mb-4" style="color: #2D2D2D;">3. Get Paid</h3>
+<p class="font-medium leading-relaxed" style="color: #2D2D2D; opacity: 0.85;">
+            Earn 30% recurring on every subscriber. Track everything in your dashboard.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- END: HowItWorks -->
+<!-- BEGIN: CommunityPanel -->
+<section class="py-24 px-6" id="community" style="background: linear-gradient(180deg, #F3D3DB 0%, #FBF5E4 50%, #D9E4F7 100%);">
+<div class="max-w-4xl mx-auto fade-in-up text-center">
+<span class="font-extrabold tracking-widest uppercase text-sm mb-4 inline-block" style="color: #91A48F;">Insider Access</span>
+<h2 class="text-4xl md:text-5xl font-black mb-8" style="color: #2D2D2D;">Bloom Together</h2>
+<div class="sticky-note sticky-note--pink inline-block px-6 py-5 mb-12 max-w-2xl text-left">
+  <p class="text-lg font-medium leading-relaxed m-0" style="color: #2D2D2D;">Our creators are part of the garden, not just affiliates. We're all growing something better together.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-12 text-left">
+<div class="sticky-note sticky-note--green px-5 py-4 flex items-center gap-3">
+<span class="flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-white font-bold" style="background-color: #91A48F;">✓</span>
+<span class="font-bold" style="color: #2D2D2D;">Chat with the team that built SoulGarden</span>
+</div>
+<div class="sticky-note sticky-note--cream px-5 py-4 flex items-center gap-3">
+<span class="flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-white font-bold" style="background-color: #91A48F;">✓</span>
+<span class="font-bold" style="color: #2D2D2D;">Be first to try new features</span>
+</div>
+<div class="sticky-note sticky-note--blue px-5 py-4 flex items-center gap-3">
+<span class="flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-white font-bold" style="background-color: #91A48F;">✓</span>
+<span class="font-bold" style="color: #2D2D2D;">Hear what we're building before we ship</span>
+</div>
+<div class="sticky-note sticky-note--lavender px-5 py-4 flex items-center gap-3">
+<span class="flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-white font-bold" style="background-color: #91A48F;">✓</span>
+<span class="font-bold" style="color: #2D2D2D;">Connect with like-minded creators</span>
+</div>
+</div>
+<a class="inline-flex items-center justify-center gap-3 text-white px-8 py-4 rounded-2xl font-black transition-all group hover:opacity-90" href="https://discord.gg/8EcX8GZF" target="_blank" rel="noopener noreferrer" style="background-color: #2D2D2D; box-shadow: 3px 3px 0px 0px rgba(45,45,45,0.12);">
+  Join Our Discord
+  <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="currentColor" viewbox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"></path></svg>
+</a>
+</div>
+</section>
+<!-- END: CommunityPanel -->
+<!-- BEGIN: Testimonials -->
+<section class="py-24 px-6" style="background-color: #D9E4F7; background-image: none;">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16 fade-in-up">
+<h2 class="text-4xl font-black mb-4">What Our Partners Say</h2>
+<div class="flex justify-center gap-1 text-yellow-400 text-2xl">★★★★★</div>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="sticky-note sticky-note--pink p-8 fade-in-up">
+<p class="italic mb-8 text-lg font-medium" style="color: #2D2D2D;">"SoulGarden is the only affiliate program I've joined where the product actually changes lives. My community loves it, and the recurring income has been life-changing."</p>
+<div class="flex items-center gap-4">
+<img alt="Maya R" class="w-14 h-14 rounded-full border-2 border-[#C6D4F3]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDx0ukBEYL3JZOgcLs4Y2WXhz-G4NDiPjUuddzjXtWfOMexEaGGVpDvcKEg2EZ4K-B7WpyE6Hx5hCegLuWQ7tElPSui87y4ftTZ--55YN8SsX4hd2bPdj1gb9DFBHKmXeE91ksunnmY6AX93vrfPPKgs0Yhp_qwfrweP3ZgRHiRUHAZETOVxoGeenRygU4FV4tXWgR8fBcLGH6ZXYgNoWd46nO9670raPD22nWVIWfm2CeocQ9cw11nIggCIGqF-7sPG28qcUujK4bg"/>
+<div>
+<h4 class="font-extrabold leading-tight" style="color: #2D2D2D;">Maya R.</h4>
+<span class="text-sm font-bold" style="color: #91A48F;">Wellness Influencer</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="sticky-note sticky-note--green p-8 fade-in-up" style="transition-delay: 100ms">
+<p class="italic mb-8 text-lg font-medium" style="color: #2D2D2D;">"The support team is incredible. They provided assets within 24 hours. The 30% commission is very competitive and it's so easy to promote because the app is genuinely beautiful and helpful."</p>
+<div class="flex items-center gap-4">
+<img alt="Jade L" class="w-14 h-14 rounded-full border-2 border-[#C6D4F3]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF3DKJ4q3b8izBcWUME9nZO1q3JYQRl3vD7mCqL5lhByTmT7PYzoAlrx4jI1ToStQlTEqToSiT9z2L_F6KVaz6b9KNPGB6V0zMiPITS9hh41cPK8oeH09gcYvVQ3iDLv6hxPYWbgJOaBZmm2LcKHGCRoAvueu6t-yzSUmZhs4laxJLqxDz-KiIWFbuUIR0hqwcZx6WTGK5lBvUgfwmt_tD3GrrDblk6zG5qCQu7C5zz0bE8EPNNmVkfacgPN8GtjA829We54siwcwC"/>
+<div>
+<h4 class="font-extrabold leading-tight" style="color: #2D2D2D;">Jade L. <span class="text-xs font-normal block" style="color: #2D2D2D; opacity: 0.6;">@jadeonpurpose</span></h4>
+<span class="text-sm font-bold" style="color: #91A48F;">Yoga Instructor</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="sticky-note sticky-note--lavender p-8 fade-in-up" style="transition-delay: 200ms">
+<p class="italic mb-8 text-lg font-medium" style="color: #2D2D2D;">"Easy tracking, consistent payouts, and a gorgeous app. It's the easiest recommendation I make to my followers who are looking for manifestation tools."</p>
+<div class="flex items-center gap-4">
+<img alt="Sofia K" class="w-14 h-14 rounded-full border-2 border-[#C6D4F3]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2MMSsv5ReVOd93TH2Eb2BCp27YnHQ9Wyo_YuOPD5g-bW3_EQBIhz8WwpY3sGe96qovNQVRrqvbx6lnSqD4dx10gKDL36Kvw_3bPZmas4XL2TZA0ltQbDvTBP8s6IxVbJW-Li4ed5UhuwSWTnZtYxBW6I4cpH6dmeFtxu09GeQoWPTMm-Hrh-UfBefzesLjawtgC1StVIky23PLvpinJk56ALAJ48v8CxsPExtzJTk1ROQY3CtpLSGUACttSsneGpz6Q4XJTCCTYmk"/>
+<div>
+<h4 class="font-extrabold leading-tight" style="color: #2D2D2D;">Sofia K.</h4>
+<span class="text-sm font-bold" style="color: #91A48F;">Life Coach</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Testimonials -->
+<!-- BEGIN: FAQ -->
+<section class="py-24 px-6 bg-white" id="faq">
+<div class="max-w-3xl mx-auto fade-in-up">
+<h2 class="text-4xl font-black mb-12 text-center">Frequently Asked Questions</h2>
+<div class="space-y-4" id="faq-container">
+<!-- FAQ items are handled by script for better management -->
+</div>
+</div>
+</section>
+<!-- END: FAQ -->
+<!-- BEGIN: FinalCTA (footer CTA + garden image, matches main SoulGarden landing) -->
+<section class="relative overflow-hidden min-h-[420px] flex flex-col justify-center" style="background-image: url('../assets/sunny_garden.png'); background-size: cover; background-position: center;">
+<div class="max-w-4xl mx-auto text-center relative z-10 py-20 px-6 fade-in-up">
+<h2 class="text-3xl md:text-5xl font-black mb-4" style="color: #2D2D2D;">Your first magical plant is waiting.</h2>
+<p class="text-lg md:text-xl font-medium mb-8 opacity-90" style="color: #2D2D2D;">You've been scrolling for a while. That energy could've grown something beautiful by now.</p>
+<a href="#" class="inline-block bg-black text-white px-10 py-4 rounded-xl font-black text-lg transition-all hover:opacity-90 active:scale-95">Become An Affiliate</a>
+</div>
+</section>
+<!-- END: FinalCTA -->
+<!-- BEGIN: Footer (bottom bar) -->
+<footer class="py-4 px-6 border-t border-gray-200/80" style="background-color: rgba(251,245,228,0.95);">
+<div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4 text-sm font-medium" style="color: #2D2D2D;">
+<a href="#" class="font-black" style="color: #2D2D2D;">SoulGarden</a>
+<div class="flex flex-wrap justify-center gap-3 sm:gap-6">
+<a class="hover:opacity-80" href="#">Privacy Policy</a>
+<span class="opacity-50">|</span>
+<a class="hover:opacity-80" href="#">Terms of Use</a>
+</div>
+</div>
+</footer>
+<!-- END: Footer -->
+<script data-purpose="calculator-logic">const basicSlider = document.getElementById('basic-slider');
+    const proSlider = document.getElementById('pro-slider');
+    const basicCount = document.getElementById('basic-referral-count');
+    const proCount = document.getElementById('pro-referral-count');
+    const totalEarnings = document.getElementById('total-earnings');
+
+    const BASIC_RATE = 1.50;
+    const PRO_RATE = 12.00;
+
+    function updateCalculator() {
+      const bCount = parseInt(basicSlider.value);
+      const pCount = parseInt(proSlider.value);
+      
+      basicCount.textContent = bCount;
+      proCount.textContent = pCount;
+      
+      const targetValue = (bCount * BASIC_RATE) + (pCount * PRO_RATE);
+      
+      let startValue = parseFloat(totalEarnings.textContent.replace(/,/g, ''));
+      const duration = 200;
+      const startTime = performance.now();
+
+      function animate(currentTime) {
+        const elapsed = currentTime - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        const current = startValue + (targetValue - startValue) * progress;
+        totalEarnings.textContent = current.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        if (progress < 1) requestAnimationFrame(animate);
+      }
+      requestAnimationFrame(animate);
+    }
+
+    basicSlider.addEventListener('input', updateCalculator);
+    proSlider.addEventListener('input', updateCalculator);</script>
+<script data-purpose="faq-logic">
+    const faqs = [
+      { q: "How much can I earn?", a: "Earn 30% recurring commission on every subscriber you refer, for as long as they stay. The more active subscribers you bring, the more you earn." },
+      { q: "When do I get paid?", a: "Every 30 days, automatically. We pay via PayPal or Stripe once you hit the $50 minimum." },
+      { q: "Is there a cost to join?", a: "No. The SoulGarden affiliate program is free for everyone." },
+      { q: "Can I promote on multiple platforms?", a: "Yes. Share your link on Instagram, TikTok, YouTube, your blog, or newsletter. Wherever your audience is." },
+      { q: "Who can I contact for help?", a: "Join our Discord community. We have a dedicated support team for affiliates ready to help." },
+      { q: "How do I track my earnings?", a: "Your private dashboard shows clicks, trials, conversions, and pending payouts in real time." }
+    ];
+
+    const faqContainer = document.getElementById('faq-container');
+    
+    faqs.forEach((item, index) => {
+      const div = document.createElement('div');
+      const noteColor = index % 2 === 0 ? 'sticky-note--green' : 'sticky-note--pink';
+      div.className = `accordion-item sticky-note ${noteColor} mb-4 p-0 overflow-hidden`;
+      div.innerHTML = `
+        <button class="w-full py-6 px-6 flex justify-between items-center text-left focus:outline-none group">
+          <span class="text-xl font-extrabold transition-colors group-hover:opacity-80" style="color: #2D2D2D;">${item.q}</span>
+          <span class="accordion-icon transition-transform text-2xl flex-shrink-0">⌄</span>
+        </button>
+        <div class="accordion-content px-6">
+          <p class="font-medium leading-relaxed pb-6" style="color: #2D2D2D; opacity: 0.9;">${item.a}</p>
+        </div>
+      `;
+      div.querySelector('button').addEventListener('click', () => {
+        div.classList.toggle('active');
+      });
+      faqContainer.appendChild(div);
+    });
+  </script>
+<script data-purpose="scroll-animations">
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+  </script>
+</body></html>
